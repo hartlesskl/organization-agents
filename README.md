@@ -1,14 +1,15 @@
 # organization-agents
 
-A team of six AI employee agents that work together to manage Karen's personal brand. They run in [Claude Code](https://code.claude.com/docs/en/overview).
+A team of seven AI employee agents that work together to manage Karen's personal brand and the home life around it. They run in [Claude Code](https://code.claude.com/docs/en/overview).
 
 | Agent | Ask about |
 |---|---|
 | Director of Communications | Message, positioning, priorities, announcements |
+| Marketing Manager | Visual branding, templates, graphics, thumbnails |
 | Social Media Manager | Posts, content calendar, replies |
 | Data Engineer | Metrics, reports, automation, technical accuracy |
 | Household Manager | Schedule, errands, vendors, time available |
-| Interior Decorator | Rooms, home office, on-camera backdrop |
+| Interior Decorator | Interior design at home, and room advice for filming |
 | Job Coach | Career plan, resume, interviews, networking |
 
 ## Talk to the team
@@ -21,7 +22,8 @@ Some openers:
 - "Team, introduce yourselves, then help me fill in the brand file."
 - "Everyone, I want to publish one article a month. What would each of you need?"
 - "Social Media Manager and Job Coach, agree on three post topics for January."
-- "Interior Decorator, my video background looks dull. What should I change first?"
+- "Marketing Manager, design a cover template for my article series."
+- "Interior Decorator and Household Manager, help me plan a room makeover."
 
 Bringing in the whole team uses more of your plan's usage than asking one agent.
 
