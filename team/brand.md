@@ -8,6 +8,6 @@ What the team knows about Karen's brand. Every agent reads this first. This repo
 - **Themes to repeat:** Microsoft Fabric, including dbt, data engineering, data pipelines, and management of the platform.
 - **Topics that are off limits:** Not set
 - **Where the brand appears:** LinkedIn and Medium. Maybe other social media platforms later.
-- **Time available each week:** Not set
+- **Time available each week:** 10 to 20 hours
 - **Look and feel:** Not set
 - **How success is measured:** Not set
