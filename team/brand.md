@@ -10,4 +10,4 @@ What the team knows about Karen's brand. Every agent reads this first. This repo
 - **Where the brand appears:** LinkedIn and Medium for articles, and the Microsoft Fabric Community forum for answering questions. Maybe other social media platforms later.
 - **Time available each week:** 10 to 20 hours
 - **Look and feel:** Not set
-- **How success is measured:** Not set
+- **How success is measured:** Being invited to speak, starting with small groups and working toward FabCon, the Microsoft Fabric conference. More readers on LinkedIn, with at least double the current followers. A newsletter people can subscribe to.
