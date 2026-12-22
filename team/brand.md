@@ -6,7 +6,7 @@ What the team knows about Karen's brand. Every agent reads this first. This repo
 - **Who it is for:** Anybody interested in moving to Microsoft Fabric or just getting started with it, definitely including platform admins. Fabric is a fairly new platform, so expect newcomers.
 - **What Karen should be known for:** All aspects of Microsoft Fabric. This is a goal Karen is working toward, so don't state it as a current claim.
 - **Themes to repeat:** Microsoft Fabric, including dbt, data engineering, data pipelines, and management of the platform.
-- **Topics that are off limits:** Not set
+- **Topics that are off limits:** Employer details.
 - **Where the brand appears:** LinkedIn and Medium for articles, and the Microsoft Fabric Community forum for answering questions. Maybe other social media platforms later.
 - **Time available each week:** 10 to 20 hours
 - **Look and feel:** Not set
