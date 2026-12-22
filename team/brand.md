@@ -9,5 +9,5 @@ What the team knows about Karen's brand. Every agent reads this first. This repo
 - **Topics that are off limits:** Employer details.
 - **Where the brand appears:** LinkedIn and Medium for articles, and the Microsoft Fabric Community forum for answering questions. TikTok videos of some of the content, starting within the next year. Karen is new to video editing and TikTok. Maybe other social media platforms later.
 - **Time available each week:** 10 to 20 hours
-- **Look and feel:** Warm and cozy, and a little whimsical.
+- **Look and feel:** Warm and cozy, and a little whimsical, while still looking serious enough for technical readers. IBM Plex Sans and Mono, a warm cream background with navy, yellow-green, leaf green, chestnut and lilac, soft round shapes, and lilac for diagram highlights and table headers.
 - **How success is measured:** Being invited to speak, starting with small groups and working toward FabCon, the Microsoft Fabric conference. More readers on LinkedIn, with at least double the current followers. A newsletter people can subscribe to.
