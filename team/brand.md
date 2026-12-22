@@ -2,12 +2,12 @@
 
 What the team knows about Karen's brand. Every agent reads this first. This repository is public, so keep private details out. "Not set" means the team should ask, not guess.
 
-- **What Karen wants the brand to achieve:** Not set
+- **What Karen wants the brand to achieve:** Become an expert in Microsoft Fabric and an overall voice on it.
 - **Who it is for:** Not set
-- **What Karen should be known for:** Not set
-- **Themes to repeat:** Not set
+- **What Karen should be known for:** All aspects of Microsoft Fabric. This is a goal Karen is working toward, so don't state it as a current claim.
+- **Themes to repeat:** Microsoft Fabric, including dbt, data engineering, data pipelines, and management of the platform.
 - **Topics that are off limits:** Not set
-- **Where the brand appears:** Not set
+- **Where the brand appears:** LinkedIn and Medium. Maybe other social media platforms later.
 - **Time available each week:** Not set
 - **Look and feel:** Not set
 - **How success is measured:** Not set
